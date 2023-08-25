@@ -38,6 +38,6 @@ Our Project Roadmap outlines the progressive path we'll take throughout the BCA 
 
 Stay tuned for updates and milestones as we move forward together.
 
-Next: [Assignment Index](link-to-assignment-index)
+Next: [Assignment Index](https://github.com/dev-kant-kumar/BCA-VBU-2023-Assignments/wiki/Assignment-Index)
 
 ---
