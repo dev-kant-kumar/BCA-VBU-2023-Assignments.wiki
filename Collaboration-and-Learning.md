@@ -26,7 +26,7 @@ Technology is ever-evolving, and learning is a lifelong journey. Here's how you 
 While assignments form the core, explore additional coding challenges and projects beyond the curriculum. Experimentation is key to mastering programming.
 
 ### 2. **Curated Resources**
-Visit the [Resources and Tips](link-to-resources-page) page for curated tutorials, articles, and resources to enhance your coding skills.
+Visit the [Resources and Tips](https://github.com/dev-kant-kumar/BCA-VBU-2023-Assignments/wiki/Resources-and-Tips) page for curated tutorials, articles, and resources to enhance your coding skills.
 
 ### 3. **Coding Practice**
 Consistent coding practice hones your skills. Participate in coding challenges, online competitions, and hackathons to push your limits.
@@ -38,6 +38,4 @@ Join online coding communities and forums. Engage in discussions, ask questions,
 
 Remember, every interaction you make contributes to the collaborative spirit of this community. Whether you're a beginner or an experienced coder, your insights and experiences are valuable. Let's learn, share, and grow together.
 
-Next: [Resources and Tips](link-to-resources-page)
-
----
+Next: [Resources and Tips](https://github.com/dev-kant-kumar/BCA-VBU-2023-Assignments/wiki/Resources-and-Tips)
