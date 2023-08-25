@@ -149,6 +149,7 @@ Welcome to the Assignment Index for the C Programming Lab in the 1st semester of
 
 These assignments cover a diverse range of topics, providing you with hands-on experience in C programming. As you progress, remember that each assignment is an opportunity to deepen your understanding and enhance your coding skills. Feel free to explore and embark on this exciting coding journey!
 
-Next: [Navigation in the Wiki](link-to-navigation-page)
+Next: [Navigation in the Wiki](https://github.com/dev-kant-kumar/BCA-VBU-2023-Assignments/wiki/Navigating-the-Wiki
+)
 
 ---
