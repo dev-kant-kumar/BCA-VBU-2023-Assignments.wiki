@@ -3,7 +3,7 @@
 Welcome to the Assignment Index for the C Programming Lab in the 1st semester of the BCA program at Vinoba Bhave University, Hazaribag. This index provides you with a comprehensive list of the 45 programming assignments you'll be tackling in this semester. Each assignment is accompanied by a concise description to guide your coding journey.
 
 **Course Details:**
-- Course: IMCA
+- Course: BCA
 - Subject: C Programming Lab
 - Semester: 1st
 - Paper Code: BCA P1007
