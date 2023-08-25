@@ -4,29 +4,29 @@ Welcome to the "Resources and Tips" section of the BCA-VBU-2023-Assignments Wiki
 
 ## Online Learning Platforms
 
-### 1. **Codecademy**
+### 1. **[Codecademy](https://www.codecademy.com/)**
    - Offers interactive coding lessons across a variety of programming languages.
 
-### 2. **Coursera**
+### 2. **[Coursera](https://www.coursera.org/)**
    - Provides courses from universities and institutions worldwide, covering a wide range of topics.
 
-### 3. **LeetCode**
+### 3. **[LeetCode](https://leetcode.com/)**
    - Focuses on coding challenges that prepare you for technical interviews and competitive programming.
 
 ## Coding Practice and Challenges
 
-### 1. **HackerRank**
+### 1. **[HackerRank](https://www.hackerrank.com/)**
    - Offers coding challenges, competitions, and interview preparation kits.
 
-### 2. **Project Euler**
+### 2. **[Project Euler](https://projecteuler.net/)**
    - Presents a series of challenging mathematical/computational problems that require creative problem-solving.
 
 ## Online Communities and Forums
 
-### 1. **Stack Overflow**
+### 1. **[Stack Overflow](https://stackoverflow.com/)**
    - A go-to platform for asking coding questions and receiving answers from experienced programmers.
 
-### 2. **Reddit Programming Community (r/programming)**
+### 2. **[Reddit Programming Community (r/programming)](https://www.reddit.com/r/programming/)**
    - Engage in discussions, share resources, and stay updated with the latest trends in programming.
 
 ## Books for Beginners
@@ -39,10 +39,10 @@ Welcome to the "Resources and Tips" section of the BCA-VBU-2023-Assignments Wiki
 
 ## Online Coding Tutorials
 
-### 1. **GeeksforGeeks**
+### 1. **[GeeksforGeeks](https://www.geeksforgeeks.org/)**
    - Offers a vast collection of tutorials and articles on various programming concepts.
 
-### 2. **The Net Ninja (YouTube)**
+### 2. **[The Net Ninja (YouTube)](https://www.youtube.com/c/TheNetNinja)**
    - Provides clear and engaging video tutorials on programming topics.
 
 ## Tips for Effective Learning
@@ -66,7 +66,4 @@ Welcome to the "Resources and Tips" section of the BCA-VBU-2023-Assignments Wiki
 
 Remember, learning to code is a journey that requires patience and perseverance. These resources and tips are your allies as you navigate through the exciting world of programming. Stay curious, keep coding, and enjoy the process of continuous growth.
 
-Next: [Updates and Achievements](link-to-updates-page)
-
----
-
+Next: [Updates and Achievements](https://github.com/dev-kant-kumar/BCA-VBU-2023-Assignments/wiki/Updates-and-Achievements)
