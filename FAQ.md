@@ -43,7 +43,6 @@ For any other questions or assistance, feel free to contact us:
 
 Your questions and feedback are valuable to us. Let's continue this journey of learning, coding, and growth together!
 
-Next: [Contact](link-to-contact-page)
 
 ---
 
