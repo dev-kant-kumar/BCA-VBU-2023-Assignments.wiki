@@ -41,6 +41,4 @@ Welcome to the "Updates and Achievements" section of the BCA-VBU-2023-Assignment
 
 This section is a testament to your hard work, dedication, and the supportive coding community we're building together. As you celebrate your achievements, remember that your journey inspires others and contributes to the vibrant coding culture within our university.
 
-Next: [FAQ](link-to-faq-page)
-
----
+Next: [FAQ](https://github.com/dev-kant-kumar/BCA-VBU-2023-Assignments/wiki/FAQ)
